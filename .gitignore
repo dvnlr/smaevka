@@ -1,0 +1,24 @@
+node_modules/
+.expo/
+dist/
+private/
+android/
+ios/
+.env*
+*.jks
+*.keystore
+*.apk
+.DS_Store
+# Personal migration notes, local data and signed releases
+/SPEC.md
+*.apk.idsig
+*.aab
+*.db
+*.db-*
+*.sqlite*
+*.json.gz
+history.json
+*.log
+*.pem
+*.p12
+__pycache__/

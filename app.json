@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Смаевка",
+    "slug": "kachalka",
+    "scheme": "kachalkalog",
+    "version": "1.1.2",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "app.kachalka.log",
+      "allowBackup": false,
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ],
+      "versionCode": 4,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/zhimych.png",
+        "backgroundColor": "#FFEB9D"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "app.kachalka.log"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-background-task",
+      "expo-web-browser",
+      "expo-sqlite",
+      "expo-sharing"
+    ],
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/zhimych.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#12382D"
+    }
+  }
+}
